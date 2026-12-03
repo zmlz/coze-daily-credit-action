@@ -2,7 +2,7 @@ name: Coze daily credit
 
 on:
   schedule:
-    - cron: "20 * * * *"
+    - cron: "30 21 * * *"
   workflow_dispatch:
 
 permissions:
